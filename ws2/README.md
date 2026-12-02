@@ -24,7 +24,7 @@ In this worksheet, I built a small 32-bit x86 kernel from scratch, booted it via
 - Installs a 256-entry IDT and routes IRQ1 (vector `0x21`) through `irq1_stub` to read scancodes from port `0x60` and send the end-of-interrupt signal (`0x20`) back to port `0x20`.
 - Provides an interactive framebuffer shell supporting `help`, `clear`, `echo <text>`, `about`, and basic math.
 
-![Interactive shell running in QEMU](screenshots/shel.png)
+![Shell screenshot](screenshots/ws2-shell.png)
 
 ## Collaboration & Authorship
 Completed individually on `csctcloud.uwe.ac.uk` for UFCFWK-15-2, with no collaboration with other students.
